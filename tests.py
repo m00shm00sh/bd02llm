@@ -1,0 +1,10 @@
+from functions import run_python_file
+for a in (
+    run_python_file("calculator", "main.py"),
+    run_python_file("calculator", "main.py", ["3 + 5"]),
+    run_python_file("calculator", "tests.py"),
+    run_python_file("calculator", "../main.py"),
+    run_python_file("calculator", "nonexistent.py"),
+):
+    print(a)
+
